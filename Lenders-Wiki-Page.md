@@ -1,6 +1,6 @@
-#Variable & Function Explanations for our loan contract
+# Variable & Function Explanations for our loan contract
 
-##Global Variables
+## Global Variables
 `
 contract Lending {
     loan[]  private loans;
